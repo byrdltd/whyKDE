@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/icon-256.png" alt="" width="96"></p>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/panel-dark.png">
