@@ -1,0 +1,22 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "byrdltd"
+            }
+        ],
+        "BugReportUrl": "https://github.com/byrdltd/whyKDE/issues",
+        "Category": "Date and Time",
+        "Description": "Clock, calendar and weather in one panel item",
+        "Description[tr]": "Saat, takvim ve hava durumu tek parçada",
+        "Icon": "preferences-system-time",
+        "Id": "com.github.byrdltd.corner",
+        "License": "GPL-3.0-or-later",
+        "Name": "Corner",
+        "Name[tr]": "Köşe",
+        "Version": "1.4.0",
+        "Website": "https://github.com/byrdltd/whyKDE"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,411 @@
+# Turkish translation of pulse.
+# This file is distributed under the same license as the pulse package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: com.github.byrdltd.pulse\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-14 06:21+0300\n"
+"PO-Revision-Date: 2026-12-14 06:00+0300\n"
+"Last-Translator: byrdltd\n"
+"Language-Team: Turkish\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: config/config.qml:7
+msgctxt "@title settings page"
+msgid "Panel"
+msgstr "Panel"
+
+#: config/config.qml:12
+msgctxt "@title settings page"
+msgid "Details"
+msgstr "Ayrıntılar"
+
+#: config/config.qml:17
+msgctxt "@title settings page"
+msgid "Sensors"
+msgstr "Sensörler"
+
+#: ui/ConfigSlider.qml:14 ui/Data.qml:55
+#, javascript-format
+msgctxt "@label percent value"
+msgid "%1%"
+msgstr "%%1"
+
+#: ui/Data.qml:72
+msgctxt "@label speed unit"
+msgid "B/s"
+msgstr "B/sn"
+
+#: ui/Data.qml:72
+msgctxt "@label speed unit"
+msgid "KB/s"
+msgstr "KB/sn"
+
+#: ui/Data.qml:73
+msgctxt "@label speed unit"
+msgid "GB/s"
+msgstr "GB/sn"
+
+#: ui/Data.qml:73
+msgctxt "@label speed unit"
+msgid "MB/s"
+msgstr "MB/sn"
+
+#: ui/Data.qml:74
+msgctxt "@label speed unit"
+msgid "Kbit/s"
+msgstr "Kbit/sn"
+
+#: ui/Data.qml:74
+msgctxt "@label speed unit"
+msgid "bit/s"
+msgstr "bit/sn"
+
+#: ui/Data.qml:75
+msgctxt "@label speed unit"
+msgid "Gbit/s"
+msgstr "Gbit/sn"
+
+#: ui/Data.qml:75
+msgctxt "@label speed unit"
+msgid "Mbit/s"
+msgstr "Mbit/sn"
+
+#: ui/Data.qml:94 ui/configPanel.qml:36
+msgctxt "@label device"
+msgid "Network"
+msgstr "Ağ"
+
+#: ui/Data.qml:96
+msgctxt "@label network detail"
+msgid "Downloaded"
+msgstr "İndirilen"
+
+#: ui/Data.qml:96
+msgctxt "@label network detail"
+msgid "Peak"
+msgstr "Zirve"
+
+#: ui/Data.qml:97
+msgctxt "@label network detail"
+msgid "Uploaded"
+msgstr "Yüklenen"
+
+#: ui/Data.qml:114 ui/configPanel.qml:36 ui/configSensors.qml:106
+msgctxt "@label device"
+msgid "CPU"
+msgstr "İşlemci"
+
+#: ui/Data.qml:115 ui/Data.qml:118
+msgctxt "@label device detail"
+msgid "Frequency"
+msgstr "Frekans"
+
+#: ui/Data.qml:116 ui/configPanel.qml:36 ui/configSensors.qml:112
+msgctxt "@label device"
+msgid "GPU"
+msgstr "Ekran kartı"
+
+#: ui/Data.qml:117
+msgctxt "@label device detail"
+msgid "Memory"
+msgstr "Bellek"
+
+#: ui/Data.qml:117
+msgctxt "@label device detail"
+msgid "Power"
+msgstr "Güç"
+
+#: ui/Data.qml:119 ui/configPanel.qml:36 ui/configSensors.qml:118
+msgctxt "@label device"
+msgid "Memory"
+msgstr "Bellek"
+
+#: ui/Data.qml:120
+msgctxt "@label device detail"
+msgid "Used"
+msgstr "Kullanılan"
+
+#: ui/FullView.qml:179
+msgctxt "@info"
+msgid "Measuring…"
+msgstr "Ölçülüyor…"
+
+#: ui/OrderChips.qml:21
+msgctxt "@title:group panel items"
+msgid "Items"
+msgstr "Öğeler"
+
+#: ui/OrderChips.qml:22
+msgctxt "@label order of panel items"
+msgid "Left to right"
+msgstr "Soldan sağa"
+
+#: ui/OrderChips.qml:97
+msgctxt "@info:tooltip"
+msgid "Move left"
+msgstr "Sola al"
+
+#: ui/OrderChips.qml:105
+msgctxt "@info:tooltip"
+msgid "Move right"
+msgstr "Sağa al"
+
+#: ui/PanelLook.qml:28
+msgctxt "@title:group"
+msgid "Size and text"
+msgstr "Boyut ve yazı"
+
+#: ui/PanelLook.qml:31
+msgctxt "@label"
+msgid "Size"
+msgstr "Boyut"
+
+#: ui/PanelLook.qml:32
+msgctxt "@info"
+msgid "Relative to the panel thickness; never overflows the panel."
+msgstr "Panel kalınlığına göre; panelden taşmaz."
+
+#: ui/PanelLook.qml:36
+msgctxt "@label"
+msgid "Item spacing"
+msgstr "Öğe aralığı"
+
+#: ui/PanelLook.qml:40
+msgctxt "@label"
+msgid "Text brightness"
+msgstr "Yazı parlaklığı"
+
+#: ui/PanelLook.qml:41
+msgctxt "@info"
+msgid "Lower values look calmer on the panel."
+msgstr "Düşük değer panelde daha sakin durur."
+
+#: ui/PanelLook.qml:45
+msgctxt "@label"
+msgid "Font weight"
+msgstr "Yazı kalınlığı"
+
+#: ui/PanelLook.qml:48
+msgctxt "@item:inlistbox font weight"
+msgid "Bold"
+msgstr "Kalın"
+
+#: ui/PanelLook.qml:48
+msgctxt "@item:inlistbox font weight"
+msgid "Medium"
+msgstr "Orta"
+
+#: ui/PanelLook.qml:48
+msgctxt "@item:inlistbox font weight"
+msgid "Normal"
+msgstr "Normal"
+
+#: ui/PanelLook.qml:48
+msgctxt "@item:inlistbox font weight"
+msgid "Semibold"
+msgstr "Yarı kalın"
+
+#: ui/PanelLook.qml:53
+msgctxt "@label"
+msgid "Separators"
+msgstr "Ayırıcı çizgiler"
+
+#: ui/PanelLook.qml:54
+msgctxt "@info"
+msgid "A thin vertical line between items."
+msgstr "Öğelerin arasında ince dikey çizgi."
+
+#: ui/PanelLook.qml:58
+msgctxt "@label"
+msgid "Highlight on hover"
+msgstr "Üzerine gelince aydınlat"
+
+#: ui/PanelPreview.qml:14 ui/PopupPreview.qml:13
+msgctxt "@title:group"
+msgid "Preview"
+msgstr "Önizleme"
+
+#: ui/PanelPreview.qml:15
+msgctxt "@label"
+msgid "Panel thickness"
+msgstr "Panel kalınlığı"
+
+#: ui/PopupPreview.qml:14
+msgctxt "@label %1 width, %2 height in pixels"
+msgid "Actual size %1 × %2 px"
+msgstr "Gerçek boyut %1 × %2 piksel"
+
+#: ui/PresetSection.qml:9
+msgctxt "@info"
+msgid "Changes the size and text settings together; you can fine-tune each one afterwards."
+msgstr "Boyut ve yazı ayarlarını birlikte değiştirir; sonra tek tek düzenleyebilirsiniz."
+
+#: ui/PresetSection.qml:12
+msgctxt "@title:group"
+msgid "Presets"
+msgstr "Hazır görünüm"
+
+#: ui/PresetSection.qml:15
+msgctxt "@label"
+msgid "One-click look"
+msgstr "Tek tıkla ayarla"
+
+#: ui/PresetSection.qml:17
+msgctxt "@action:button preset"
+msgid "Minimal"
+msgstr "Sade"
+
+#: ui/PresetSection.qml:18
+msgctxt "@action:button preset"
+msgid "Balanced"
+msgstr "Dengeli"
+
+#: ui/PresetSection.qml:19
+msgctxt "@action:button preset"
+msgid "Bold"
+msgstr "Belirgin"
+
+#: ui/configPanel.qml:146
+msgctxt "@title:group"
+msgid "Network"
+msgstr "Ağ"
+
+#: ui/configPanel.qml:149
+msgctxt "@label"
+msgid "Upload speed"
+msgstr "Yükleme hızı"
+
+#: ui/configPanel.qml:150
+msgctxt "@info"
+msgid "Shows the upload next to the download on the panel; both are always in the tooltip and the popup."
+msgstr "Panelde indirmenin yanında yükleme de görünür; ikisi de üzerine gelince ve açılır pencerede yazar."
+
+#: ui/configPanel.qml:155
+msgctxt "@label"
+msgid "Unit"
+msgstr "Birim"
+
+#: ui/configPanel.qml:156
+msgctxt "@info"
+msgid "Bytes: the unit of browsers and download managers. Bits: the unit of internet plans."
+msgstr "Bayt: tarayıcı ve indirme programlarının birimi. Bit: internet paketinin birimi."
+
+#: ui/configPanel.qml:160
+msgctxt "@item:inlistbox"
+msgid "Bits (Mbit/s)"
+msgstr "Bit (Mbit/sn)"
+
+#: ui/configPanel.qml:160
+msgctxt "@item:inlistbox"
+msgid "Bytes (MB/s)"
+msgstr "Bayt (MB/sn)"
+
+#: ui/configPopup.qml:64
+msgctxt "@title:group"
+msgid "Cards"
+msgstr "Kartlar"
+
+#: ui/configPopup.qml:67
+msgctxt "@label"
+msgid "Popup size"
+msgstr "Pencere boyutu"
+
+#: ui/configPopup.qml:68
+msgctxt "@info"
+msgid "The size of the window that opens on click."
+msgstr "Tıklayınca açılan pencerenin büyüklüğü."
+
+#: ui/configPopup.qml:72
+msgctxt "@label"
+msgid "Curve of the last 2 minutes"
+msgstr "Son 2 dakikanın eğrisi"
+
+#: ui/configPopup.qml:73
+msgctxt "@info"
+msgid "Usage for devices (colored by temperature), download speed for the network."
+msgstr "Aygıtta kullanım (renk sıcaklıktan), ağda indirme hızı."
+
+#: ui/configPopup.qml:77
+msgctxt "@label"
+msgid "Detail rows"
+msgstr "Ayrıntı satırları"
+
+#: ui/configPopup.qml:78
+msgctxt "@info"
+msgid "Frequency, power, memory; for the network the peak speed and the totals downloaded and uploaded."
+msgstr "Frekans, güç, bellek; ağda zirve hız ve toplam indirilen ile yüklenen."
+
+#: ui/configSensors.qml:27
+msgctxt "@item:inlistbox"
+msgid "Automatic (the card with the most memory)"
+msgstr "Otomatik (belleği en büyük kart)"
+
+#: ui/configSensors.qml:29
+msgctxt "@item:inlistbox"
+msgid "All (the sum of all interfaces)"
+msgstr "Tümü (bütün arayüzlerin toplamı)"
+
+#: ui/configSensors.qml:41
+msgctxt "@title:group"
+msgid "Readings"
+msgstr "Ölçüm"
+
+#: ui/configSensors.qml:42
+msgctxt "@label"
+msgid "KDE sensor service"
+msgstr "KDE ölçüm servisi"
+
+#: ui/configSensors.qml:45
+msgctxt "@label"
+msgid "Refresh"
+msgstr "Yenileme"
+
+#: ui/configSensors.qml:46
+msgctxt "@info"
+msgid "How often the numbers on the panel update. The curve always samples every 2 seconds."
+msgstr "Paneldeki sayıların güncellenme aralığı. Eğri her zaman 2 saniyede bir örnek alır."
+
+#: ui/configSensors.qml:47
+msgctxt "@label milliseconds"
+msgid "%1 ms"
+msgstr "%1 ms"
+
+#: ui/configSensors.qml:50
+msgctxt "@label"
+msgid "GPU"
+msgstr "Ekran kartı"
+
+#: ui/configSensors.qml:51
+msgctxt "@info"
+msgid "With an integrated GPU too, automatic picks the one with more memory."
+msgstr "Tümleşik ekran kartı da varsa otomatik seçim belleği büyük olanı alır."
+
+#: ui/configSensors.qml:62
+msgctxt "@label"
+msgid "Network interface"
+msgstr "Ağ arayüzü"
+
+#: ui/configSensors.qml:63
+msgctxt "@info"
+msgid "The network speed is read from this interface."
+msgstr "Ağ hızı bu arayüzden okunur."
+
+#: ui/configSensors.qml:76
+msgctxt "@title:group"
+msgid "Color thresholds"
+msgstr "Renk eşikleri"
+
+#: ui/configSensors.qml:80
+msgctxt "@label"
+msgid "Color scale"
+msgstr "Renk ölçeği"
+
+#: ui/configSensors.qml:81
+msgctxt "@info"
+msgid "The icon is blue at the cool end and red at the hot end. The hot end should be the part's maximum temperature from its maker."
+msgstr "Simge soğuk uçta mavi, sıcak uçta kırmızıdır. Sıcak uç, parçanın üreticinin verdiği en yüksek sıcaklık olmalıdır."

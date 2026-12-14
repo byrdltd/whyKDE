@@ -1,0 +1,743 @@
+# Turkish translation of corner.
+# This file is distributed under the same license as the corner package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: com.github.byrdltd.corner\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-14 06:21+0300\n"
+"PO-Revision-Date: 2026-12-14 06:00+0300\n"
+"Last-Translator: byrdltd\n"
+"Language-Team: Turkish\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: config/config.qml:7
+msgctxt "@title settings page"
+msgid "Panel"
+msgstr "Panel"
+
+#: config/config.qml:12
+msgctxt "@title settings page"
+msgid "Details"
+msgstr "Ayrıntılar"
+
+#: config/config.qml:17
+msgctxt "@title settings page"
+msgid "Location"
+msgstr "Konum"
+
+#: ui/CalendarPane.qml:73
+msgctxt "@action:button go to the current month"
+msgid "Today"
+msgstr "Bugün"
+
+#: ui/CalendarPane.qml:202
+msgctxt "@label the holiday is today"
+msgid "Today"
+msgstr "Bugün"
+
+#: ui/ConfigSlider.qml:14 ui/Data.qml:74
+#, javascript-format
+msgctxt "@label percent value"
+msgid "%1%"
+msgstr "%%1"
+
+#: ui/Data.qml:76
+msgctxt "@label wind speed"
+msgid "%1 mph"
+msgstr "%1 mph"
+
+#: ui/Data.qml:77
+msgctxt "@label wind speed"
+msgid "%1 km/h"
+msgstr "%1 km/sa"
+
+#: ui/Data.qml:101
+msgctxt "@label long date, a Qt date format"
+msgid "dddd, MMMM d, yyyy"
+msgstr "d MMMM yyyy, dddd"
+
+#: ui/Data.qml:111
+msgctxt "@label date of a holiday, a Qt date format"
+msgid "dddd, MMMM d"
+msgstr "d MMMM dddd"
+
+#: ui/Data.qml:114
+msgctxt "@label a holiday is n days away"
+msgid "in %1 day"
+msgid_plural "in %1 days"
+msgstr[0] "%1 gün sonra"
+msgstr[1] "%1 gün sonra"
+
+#: ui/Data.qml:121
+msgctxt "@info"
+msgid "No place chosen"
+msgstr "Konum seçilmedi"
+
+#: ui/Data.qml:123
+msgctxt "@info"
+msgid "Loading…"
+msgstr "Yükleniyor…"
+
+#: ui/Data.qml:123
+msgctxt "@info"
+msgid "No data"
+msgstr "Veri yok"
+
+#: ui/Data.qml:127
+msgctxt "@info %1 sunrise time, %2 sunset time"
+msgid "Sunrise %1 · sunset %2"
+msgstr "Gün doğumu %1 · batımı %2"
+
+#: ui/Data.qml:232
+msgctxt "@info"
+msgid "Could not read the data"
+msgstr "Veri okunamadı"
+
+#: ui/Data.qml:235
+msgctxt "@info"
+msgid "No connection"
+msgstr "Bağlantı yok"
+
+#: ui/OrderChips.qml:21
+msgctxt "@title:group panel items"
+msgid "Items"
+msgstr "Öğeler"
+
+#: ui/OrderChips.qml:22
+msgctxt "@label order of panel items"
+msgid "Left to right"
+msgstr "Soldan sağa"
+
+#: ui/OrderChips.qml:97
+msgctxt "@info:tooltip"
+msgid "Move left"
+msgstr "Sola al"
+
+#: ui/OrderChips.qml:105
+msgctxt "@info:tooltip"
+msgid "Move right"
+msgstr "Sağa al"
+
+#: ui/PanelLook.qml:28
+msgctxt "@title:group"
+msgid "Size and text"
+msgstr "Boyut ve yazı"
+
+#: ui/PanelLook.qml:31
+msgctxt "@label"
+msgid "Size"
+msgstr "Boyut"
+
+#: ui/PanelLook.qml:32
+msgctxt "@info"
+msgid "Relative to the panel thickness; never overflows the panel."
+msgstr "Panel kalınlığına göre; panelden taşmaz."
+
+#: ui/PanelLook.qml:36
+msgctxt "@label"
+msgid "Item spacing"
+msgstr "Öğe aralığı"
+
+#: ui/PanelLook.qml:40
+msgctxt "@label"
+msgid "Text brightness"
+msgstr "Yazı parlaklığı"
+
+#: ui/PanelLook.qml:41
+msgctxt "@info"
+msgid "Lower values look calmer on the panel."
+msgstr "Düşük değer panelde daha sakin durur."
+
+#: ui/PanelLook.qml:45
+msgctxt "@label"
+msgid "Font weight"
+msgstr "Yazı kalınlığı"
+
+#: ui/PanelLook.qml:48
+msgctxt "@item:inlistbox font weight"
+msgid "Bold"
+msgstr "Kalın"
+
+#: ui/PanelLook.qml:48
+msgctxt "@item:inlistbox font weight"
+msgid "Medium"
+msgstr "Orta"
+
+#: ui/PanelLook.qml:48
+msgctxt "@item:inlistbox font weight"
+msgid "Normal"
+msgstr "Normal"
+
+#: ui/PanelLook.qml:48
+msgctxt "@item:inlistbox font weight"
+msgid "Semibold"
+msgstr "Yarı kalın"
+
+#: ui/PanelLook.qml:53
+msgctxt "@label"
+msgid "Separators"
+msgstr "Ayırıcı çizgiler"
+
+#: ui/PanelLook.qml:54
+msgctxt "@info"
+msgid "A thin vertical line between items."
+msgstr "Öğelerin arasında ince dikey çizgi."
+
+#: ui/PanelLook.qml:58
+msgctxt "@label"
+msgid "Highlight on hover"
+msgstr "Üzerine gelince aydınlat"
+
+#: ui/PanelPreview.qml:14 ui/PopupPreview.qml:13
+msgctxt "@title:group"
+msgid "Preview"
+msgstr "Önizleme"
+
+#: ui/PanelPreview.qml:15
+msgctxt "@label"
+msgid "Panel thickness"
+msgstr "Panel kalınlığı"
+
+#: ui/PopupPreview.qml:14
+msgctxt "@label %1 width, %2 height in pixels"
+msgid "Actual size %1 × %2 px"
+msgstr "Gerçek boyut %1 × %2 piksel"
+
+#: ui/PopupView.qml:106 ui/ToolTipCard.qml:72
+msgctxt "@info"
+msgid "Feels like %1"
+msgstr "Hissedilen %1"
+
+#: ui/PopupView.qml:107
+msgctxt "@info"
+msgid "Humidity %1"
+msgstr "Nem %1"
+
+#: ui/PopupView.qml:108
+msgctxt "@info"
+msgid "Wind %1"
+msgstr "Rüzgâr %1"
+
+#: ui/PopupView.qml:126
+msgctxt "@info"
+msgid "Choose a place in Settings → Location"
+msgstr "Ayarlar → Konum'dan bir yer seçin"
+
+#: ui/PresetSection.qml:9
+msgctxt "@info"
+msgid "Changes the size and text settings together; you can fine-tune each one afterwards."
+msgstr "Boyut ve yazı ayarlarını birlikte değiştirir; sonra tek tek düzenleyebilirsiniz."
+
+#: ui/PresetSection.qml:12
+msgctxt "@title:group"
+msgid "Presets"
+msgstr "Hazır görünüm"
+
+#: ui/PresetSection.qml:15
+msgctxt "@label"
+msgid "One-click look"
+msgstr "Tek tıkla ayarla"
+
+#: ui/PresetSection.qml:17
+msgctxt "@action:button preset"
+msgid "Minimal"
+msgstr "Sade"
+
+#: ui/PresetSection.qml:18
+msgctxt "@action:button preset"
+msgid "Balanced"
+msgstr "Dengeli"
+
+#: ui/PresetSection.qml:19
+msgctxt "@action:button preset"
+msgid "Bold"
+msgstr "Belirgin"
+
+#: ui/ToolTipCard.qml:94
+msgctxt "@label the holiday is today"
+msgid "today"
+msgstr "bugün"
+
+#: ui/WeatherCodes.js:23
+msgctxt "@info weather"
+msgid "Clear"
+msgstr "Açık"
+
+#: ui/WeatherCodes.js:24
+msgctxt "@info weather"
+msgid "Mostly clear"
+msgstr "Az bulutlu"
+
+#: ui/WeatherCodes.js:25
+msgctxt "@info weather"
+msgid "Partly cloudy"
+msgstr "Parçalı bulutlu"
+
+#: ui/WeatherCodes.js:26
+msgctxt "@info weather"
+msgid "Overcast"
+msgstr "Kapalı"
+
+#: ui/WeatherCodes.js:27
+msgctxt "@info weather"
+msgid "Fog"
+msgstr "Sisli"
+
+#: ui/WeatherCodes.js:28
+msgctxt "@info weather"
+msgid "Rime fog"
+msgstr "Kırağılı sis"
+
+#: ui/WeatherCodes.js:29
+msgctxt "@info weather"
+msgid "Light drizzle"
+msgstr "Hafif çisenti"
+
+#: ui/WeatherCodes.js:30
+msgctxt "@info weather"
+msgid "Drizzle"
+msgstr "Çisenti"
+
+#: ui/WeatherCodes.js:31
+msgctxt "@info weather"
+msgid "Dense drizzle"
+msgstr "Yoğun çisenti"
+
+#: ui/WeatherCodes.js:32
+msgctxt "@info weather"
+msgid "Freezing drizzle"
+msgstr "Donan çisenti"
+
+#: ui/WeatherCodes.js:33
+msgctxt "@info weather"
+msgid "Dense freezing drizzle"
+msgstr "Yoğun donan çisenti"
+
+#: ui/WeatherCodes.js:34
+msgctxt "@info weather"
+msgid "Light rain"
+msgstr "Hafif yağmur"
+
+#: ui/WeatherCodes.js:35
+msgctxt "@info weather"
+msgid "Rain"
+msgstr "Yağmurlu"
+
+#: ui/WeatherCodes.js:36
+msgctxt "@info weather"
+msgid "Heavy rain"
+msgstr "Kuvvetli yağmur"
+
+#: ui/WeatherCodes.js:37
+msgctxt "@info weather"
+msgid "Freezing rain"
+msgstr "Donan yağmur"
+
+#: ui/WeatherCodes.js:38
+msgctxt "@info weather"
+msgid "Heavy freezing rain"
+msgstr "Kuvvetli donan yağmur"
+
+#: ui/WeatherCodes.js:39
+msgctxt "@info weather"
+msgid "Light snow"
+msgstr "Hafif kar"
+
+#: ui/WeatherCodes.js:40
+msgctxt "@info weather"
+msgid "Snow"
+msgstr "Karlı"
+
+#: ui/WeatherCodes.js:41
+msgctxt "@info weather"
+msgid "Heavy snow"
+msgstr "Yoğun kar"
+
+#: ui/WeatherCodes.js:42
+msgctxt "@info weather"
+msgid "Snow grains"
+msgstr "Kar taneleri"
+
+#: ui/WeatherCodes.js:43
+msgctxt "@info weather"
+msgid "Light showers"
+msgstr "Hafif sağanak"
+
+#: ui/WeatherCodes.js:44
+msgctxt "@info weather"
+msgid "Showers"
+msgstr "Sağanak"
+
+#: ui/WeatherCodes.js:45
+msgctxt "@info weather"
+msgid "Violent showers"
+msgstr "Şiddetli sağanak"
+
+#: ui/WeatherCodes.js:46
+msgctxt "@info weather"
+msgid "Light snow showers"
+msgstr "Hafif kar sağanağı"
+
+#: ui/WeatherCodes.js:47
+msgctxt "@info weather"
+msgid "Snow showers"
+msgstr "Kar sağanağı"
+
+#: ui/WeatherCodes.js:48
+msgctxt "@info weather"
+msgid "Thunderstorm"
+msgstr "Gök gürültülü fırtına"
+
+#: ui/WeatherCodes.js:49
+msgctxt "@info weather"
+msgid "Thunderstorm with hail"
+msgstr "Dolulu fırtına"
+
+#: ui/WeatherCodes.js:50
+msgctxt "@info weather"
+msgid "Severe thunderstorm with hail"
+msgstr "Şiddetli dolulu fırtına"
+
+#: ui/WeatherCodes.js:52
+msgctxt "@info weather"
+msgid "Unknown"
+msgstr "Bilinmiyor"
+
+#: ui/WeatherPane.qml:52
+msgctxt "@label forecast day"
+msgid "Today"
+msgstr "Bugün"
+
+#: ui/WeatherPane.qml:52
+msgctxt "@label forecast day"
+msgid "Tomorrow"
+msgstr "Yarın"
+
+#: ui/WeatherPane.qml:73
+msgctxt "@info"
+msgid "Could not get the weather"
+msgstr "Hava durumu alınamadı"
+
+#: ui/WeatherPane.qml:73
+msgctxt "@info"
+msgid "Loading the weather…"
+msgstr "Hava durumu yükleniyor…"
+
+#: ui/WeatherPane.qml:86
+msgctxt "@title forecast section"
+msgid "Hourly"
+msgstr "Saatlik"
+
+#: ui/WeatherPane.qml:148
+msgctxt "@title forecast section"
+msgid "7 days"
+msgstr "7 gün"
+
+#: ui/configGeneral.qml:27
+msgctxt "@info"
+msgid "Type at least two letters."
+msgstr "En az iki harf yazın."
+
+#: ui/configGeneral.qml:36
+msgctxt "@info"
+msgid "Could not connect."
+msgstr "Bağlantı kurulamadı."
+
+#: ui/configGeneral.qml:40
+msgctxt "@info"
+msgid "No results."
+msgstr "Sonuç bulunamadı."
+
+#: ui/configGeneral.qml:41
+msgctxt "@info"
+msgid "Could not read the answer."
+msgstr "Yanıt okunamadı."
+
+#: ui/configGeneral.qml:50
+msgctxt "@title:group"
+msgid "Chosen place"
+msgstr "Seçili konum"
+
+#: ui/configGeneral.qml:53
+msgctxt "@label"
+msgid "Display name"
+msgstr "Görünen ad"
+
+#: ui/configGeneral.qml:54
+msgctxt "@info"
+msgid "The popup shows this name as the place."
+msgstr "Ayrıntı penceresinde konum olarak bu ad yazar."
+
+#: ui/configGeneral.qml:61
+msgctxt "@label"
+msgid "Coordinates"
+msgstr "Koordinat"
+
+#: ui/configGeneral.qml:62
+msgctxt "@info"
+msgid "The weather is fetched for this point."
+msgstr "Hava durumu bu noktaya göre alınır."
+
+#: ui/configGeneral.qml:73
+msgctxt "@title:group"
+msgid "Find a place"
+msgstr "Konum ara"
+
+#: ui/configGeneral.qml:76
+msgctxt "@label"
+msgid "City, district or village"
+msgstr "Şehir, ilçe ya da köy"
+
+#: ui/configGeneral.qml:79
+msgctxt "@info:placeholder"
+msgid "e.g. Paris"
+msgstr "ör. Ankara"
+
+#: ui/configGeneral.qml:84
+msgctxt "@action:button"
+msgid "Search"
+msgstr "Ara"
+
+#: ui/configGeneral.qml:92
+msgctxt "@info"
+msgid "Searching…"
+msgstr "Aranıyor…"
+
+#: ui/configGeneral.qml:110
+msgctxt "@action:button"
+msgid "Choose"
+msgstr "Seç"
+
+#: ui/configGeneral.qml:117
+msgctxt "@info %1 is a place"
+msgid "%1 is chosen. It is saved when you press Apply."
+msgstr "%1 seçildi. Uygula'ya basınca kaydedilir."
+
+#: ui/configGeneral.qml:125
+msgctxt "@title:group"
+msgid "Data"
+msgstr "Veri"
+
+#: ui/configGeneral.qml:128
+msgctxt "@label"
+msgid "Units"
+msgstr "Birimler"
+
+#: ui/configGeneral.qml:129
+msgctxt "@info"
+msgid "Automatic follows the system: °F and mph only where they are the norm."
+msgstr "Otomatik, sistemi izler: °F ve mph yalnız yaygın olduğu yerlerde kullanılır."
+
+#: ui/configGeneral.qml:132
+msgctxt "@item:inlistbox units"
+msgid "Automatic"
+msgstr "Otomatik"
+
+#: ui/configGeneral.qml:132
+msgctxt "@item:inlistbox units"
+msgid "°C, km/h"
+msgstr "°C, km/sa"
+
+#: ui/configGeneral.qml:133
+msgctxt "@item:inlistbox units"
+msgid "°F, mph"
+msgstr "°F, mph"
+
+#: ui/configGeneral.qml:138
+msgctxt "@label"
+msgid "Refresh the weather"
+msgstr "Hava durumunu yenile"
+
+#: ui/configGeneral.qml:139
+msgctxt "@info"
+msgid "Source: Open-Meteo (no key needed). Holidays: Nager.Date."
+msgstr "Kaynak: Open-Meteo (anahtar gerekmez). Tatiller: Nager.Date."
+
+#: ui/configGeneral.qml:140
+msgctxt "@label refresh interval"
+msgid "%1 min"
+msgid_plural "%1 min"
+msgstr[0] "%1 dk"
+msgstr[1] "%1 dk"
+
+#: ui/configPanel.qml:40
+msgctxt "@label panel item"
+msgid "Calendar"
+msgstr "Takvim"
+
+#: ui/configPanel.qml:40
+msgctxt "@label panel item"
+msgid "Clock"
+msgstr "Saat"
+
+#: ui/configPanel.qml:40
+msgctxt "@label panel item"
+msgid "Weather"
+msgstr "Hava durumu"
+
+#: ui/configPanel.qml:116
+msgctxt "@info"
+msgid "Changes the size, text and calendar page settings together; you can fine-tune each one afterwards."
+msgstr "Boyut, yazı ve takvim yaprağı ayarlarını birlikte değiştirir; sonra tek tek düzenleyebilirsiniz."
+
+#: ui/configPanel.qml:167
+msgctxt "@title:group"
+msgid "Weather and clock"
+msgstr "Hava durumu ve saat"
+
+#: ui/configPanel.qml:170
+msgctxt "@label"
+msgid "Weather icon"
+msgstr "Hava simgesi"
+
+#: ui/configPanel.qml:175
+msgctxt "@label"
+msgid "Temperature"
+msgstr "Sıcaklık"
+
+#: ui/configPanel.qml:180
+msgctxt "@label"
+msgid "Monochrome icon"
+msgstr "Tek renk simge"
+
+#: ui/configPanel.qml:181
+msgctxt "@info"
+msgid "Drawn in the text color instead of in color."
+msgstr "Renkli simge yerine yazı rengiyle çizilir."
+
+#: ui/configPanel.qml:186
+msgctxt "@label"
+msgid "Seconds"
+msgstr "Saniye"
+
+#: ui/configPanel.qml:194
+msgctxt "@title:group"
+msgid "Calendar page and accent color"
+msgstr "Takvim yaprağı ve vurgu rengi"
+
+#: ui/configPanel.qml:197
+msgctxt "@label"
+msgid "Page style"
+msgstr "Yaprak stili"
+
+#: ui/configPanel.qml:201
+msgctxt "@item:inlistbox page style"
+msgid "Dark"
+msgstr "Koyu"
+
+#: ui/configPanel.qml:201
+msgctxt "@item:inlistbox page style"
+msgid "Light"
+msgstr "Açık"
+
+#: ui/configPanel.qml:201
+msgctxt "@item:inlistbox page style"
+msgid "Outline only"
+msgstr "Yalnız çerçeve"
+
+#: ui/configPanel.qml:206
+msgctxt "@label"
+msgid "System accent color"
+msgstr "Sistemin vurgu rengi"
+
+#: ui/configPanel.qml:207
+msgctxt "@info"
+msgid "When off, the color below is used. It also colors today in the popup."
+msgstr "Kapalıyken aşağıdaki renk kullanılır. Ayrıntı penceresindeki bugün işaretini de etkiler."
+
+#: ui/configPanel.qml:211
+msgctxt "@label"
+msgid "Custom color"
+msgstr "Özel renk"
+
+#: ui/configPanel.qml:213
+msgctxt "@title:window"
+msgid "Accent color"
+msgstr "Vurgu rengi"
+
+#: ui/configPanel.qml:216
+msgctxt "@label"
+msgid "Accent strength"
+msgstr "Vurgu yoğunluğu"
+
+#: ui/configPopup.qml:55
+msgctxt "@title:group"
+msgid "General"
+msgstr "Genel"
+
+#: ui/configPopup.qml:58
+msgctxt "@label"
+msgid "Popup size"
+msgstr "Pencere boyutu"
+
+#: ui/configPopup.qml:59
+msgctxt "@info"
+msgid "The size of the window that opens on click."
+msgstr "Tıklayınca açılan pencerenin büyüklüğü."
+
+#: ui/configPopup.qml:63
+msgctxt "@label"
+msgid "Seconds on the large clock"
+msgstr "Büyük saatte saniye"
+
+#: ui/configPopup.qml:69
+msgctxt "@title:group"
+msgid "Calendar"
+msgstr "Takvim"
+
+#: ui/configPopup.qml:72
+msgctxt "@label"
+msgid "Public holidays"
+msgstr "Resmi tatiller"
+
+#: ui/configPopup.qml:73
+msgctxt "@info"
+msgid "Marked on the calendar; the next one is written below it."
+msgstr "Takvimde işaretlenir, altta sıradaki tatil yazar."
+
+#: ui/configPopup.qml:77
+msgctxt "@label"
+msgid "Holiday country"
+msgstr "Tatil ülkesi"
+
+#: ui/configPopup.qml:78
+msgctxt "@info %1 is a two-letter country code"
+msgid "Two-letter country code. Empty: %1, from the system language."
+msgstr "İki harfli ülke kodu. Boş bırakılırsa sistem dilinden: %1."
+
+#: ui/configPopup.qml:90
+msgctxt "@label"
+msgid "Week numbers"
+msgstr "Hafta numaraları"
+
+#: ui/configPopup.qml:96
+msgctxt "@title:group"
+msgid "Weather"
+msgstr "Hava durumu"
+
+#: ui/configPopup.qml:99
+msgctxt "@label"
+msgid "Hourly forecast"
+msgstr "Saatlik tahmin"
+
+#: ui/configPopup.qml:103
+msgctxt "@label"
+msgid "Hours shown"
+msgstr "Gösterilecek saat"
+
+#: ui/configPopup.qml:105
+msgctxt "@label number of hours"
+msgid "%1 hour"
+msgid_plural "%1 hours"
+msgstr[0] "%1 saat"
+msgstr[1] "%1 saat"
+
+#: ui/configPopup.qml:108
+msgctxt "@label"
+msgid "7-day forecast"
+msgstr "7 günlük tahmin"

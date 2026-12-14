@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+    <kcfgfile name=""/>
+
+    <!-- Shown items and sensors -->
+    <group name="General">
+        <!-- Comma-separated order: cpu, gpu, ram, net -->
+        <entry name="itemOrder" type="String"><default>cpu,gpu,ram,net</default></entry>
+        <entry name="showCpu" type="Bool"><default>true</default></entry>
+        <entry name="showGpu" type="Bool"><default>true</default></entry>
+        <entry name="showRam" type="Bool"><default>true</default></entry>
+        <entry name="showNet" type="Bool"><default>true</default></entry>
+        <!-- Empty: automatic, the GPU with the most video memory (gpu/gpuN) -->
+        <entry name="gpuSensor" type="String"><default></default></entry>
+        <entry name="updateMs" type="Int"><default>1000</default></entry>
+        <!-- Empty: the sum of all interfaces (network/all); otherwise network/<interface> -->
+        <entry name="netInterface" type="String"><default></default></entry>
+    </group>
+
+    <!-- Network item: download on the panel; upload is optional -->
+    <group name="Network">
+        <entry name="netShowUpload" type="Bool"><default>false</default></entry>
+        <entry name="netUnit" type="Int"><default>0</default></entry>          <!-- 0 bytes (MB/s), 1 bits (Mbit/s) -->
+    </group>
+
+    <!-- Color thresholds (°C): blue at the cool end, red at the hot end.
+         Hot ends follow common maker limits: desktop CPU Tjmax 95, desktop GPU maximum 88,
+         DDR5 SPD5118 critical 85. The cool ends are a design choice. -->
+    <group name="Thresholds">
+        <entry name="cpuCool" type="Int"><default>40</default></entry>
+        <entry name="cpuHot" type="Int"><default>95</default></entry>
+        <entry name="gpuCool" type="Int"><default>35</default></entry>
+        <entry name="gpuHot" type="Int"><default>88</default></entry>
+        <entry name="ramCool" type="Int"><default>30</default></entry>
+        <entry name="ramHot" type="Int"><default>85</default></entry>
+    </group>
+
+    <!-- Look on the panel (the same scale and text settings as Corner) -->
+    <group name="Panel">
+        <entry name="scale" type="Int"><default>100</default></entry>
+        <entry name="spacing" type="Int"><default>100</default></entry>
+        <entry name="textOpacity" type="Int"><default>82</default></entry>
+        <entry name="fontWeight" type="Int"><default>1</default></entry>
+        <entry name="showSeparators" type="Bool"><default>true</default></entry>
+        <entry name="hoverHighlight" type="Bool"><default>true</default></entry>
+    </group>
+
+    <!-- The device cards that open on click -->
+    <group name="Popup">
+        <entry name="popupScale" type="Int"><default>100</default></entry>
+        <entry name="showCurves" type="Bool"><default>true</default></entry>
+        <entry name="showDetails" type="Bool"><default>true</default></entry>
+    </group>
+</kcfg>

@@ -1,0 +1,22 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "byrdltd"
+            }
+        ],
+        "BugReportUrl": "https://github.com/byrdltd/whyKDE/issues",
+        "Category": "System Information",
+        "Description": "CPU, GPU, memory and network: usage and temperature at a glance",
+        "Description[tr]": "İşlemci, ekran kartı, bellek ve ağ: kullanım ve sıcaklık tek bakışta",
+        "Icon": "utilities-system-monitor",
+        "Id": "com.github.byrdltd.pulse",
+        "License": "GPL-3.0-or-later",
+        "Name": "Pulse",
+        "Name[tr]": "Nabız",
+        "Version": "1.2.0",
+        "Website": "https://github.com/byrdltd/whyKDE"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+    <kcfgfile name=""/>
+
+    <!-- Place and data -->
+    <group name="General">
+        <!-- No place is built in: while empty no request reaches the weather service and "No place chosen" shows -->
+        <entry name="placeName" type="String"><default></default></entry>
+        <entry name="latitude" type="Double"><default>0</default></entry>
+        <entry name="longitude" type="Double"><default>0</default></entry>
+        <entry name="refreshMinutes" type="Int"><default>15</default></entry>
+        <!-- 0 automatic (from the system locale), 1 °C and km/h, 2 °F and mph -->
+        <entry name="units" type="Int"><default>0</default></entry>
+    </group>
+
+    <!-- Look on the panel -->
+    <group name="Panel">
+        <!-- Comma-separated order: weather, clock, calendar -->
+        <entry name="itemOrder" type="String"><default>weather,clock,calendar</default></entry>
+        <entry name="showWeather" type="Bool"><default>true</default></entry>
+        <entry name="showClock" type="Bool"><default>true</default></entry>
+        <entry name="showCalendar" type="Bool"><default>true</default></entry>
+
+        <entry name="scale" type="Int"><default>100</default></entry>          <!-- % -->
+        <entry name="spacing" type="Int"><default>100</default></entry>        <!-- % -->
+        <entry name="textOpacity" type="Int"><default>82</default></entry>     <!-- % -->
+        <entry name="fontWeight" type="Int"><default>1</default></entry>       <!-- 0 normal, 1 medium, 2 semibold, 3 bold -->
+        <entry name="showSeparators" type="Bool"><default>true</default></entry>
+        <entry name="hoverHighlight" type="Bool"><default>true</default></entry>
+
+        <entry name="showWeatherIcon" type="Bool"><default>true</default></entry>
+        <entry name="showTemperature" type="Bool"><default>true</default></entry>
+        <entry name="monoWeatherIcon" type="Bool"><default>false</default></entry>
+        <entry name="showSeconds" type="Bool"><default>false</default></entry>
+
+        <entry name="badgeStyle" type="Int"><default>0</default></entry>       <!-- 0 dark, 1 light, 2 outline -->
+        <entry name="useSystemAccent" type="Bool"><default>true</default></entry>
+        <entry name="accentColor" type="Color"><default>#4c8bd6</default></entry>
+        <entry name="accentStrength" type="Int"><default>75</default></entry>  <!-- % -->
+    </group>
+
+    <!-- The popup that opens on click -->
+    <group name="Popup">
+        <entry name="popupScale" type="Int"><default>100</default></entry>
+        <entry name="popupSeconds" type="Bool"><default>true</default></entry>
+        <entry name="showHourly" type="Bool"><default>true</default></entry>
+        <entry name="hourCount" type="Int"><default>10</default></entry>
+        <entry name="showDaily" type="Bool"><default>true</default></entry>
+        <entry name="showHolidays" type="Bool"><default>true</default></entry>
+        <!-- Two-letter country code; empty: the country of the system locale -->
+        <entry name="holidayCountry" type="String"><default></default></entry>
+        <entry name="showWeekNumbers" type="Bool"><default>false</default></entry>
+    </group>
+
+    <group name="Cache">
+        <!-- The last good weather response: shown at start without waiting for the network -->
+        <entry name="cachedWeather" type="String"><default></default></entry>
+    </group>
+</kcfg>
