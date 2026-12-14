@@ -135,43 +135,59 @@ Item {
     }
     Component {
         id: clockC
-        Row {
-            // Vertically one line shrinks until it fits the panel width
+        Column {
+            id: clock
+            // Vertically AM/PM moves to its own line and the time shrinks until it fits the panel width
+            readonly property bool stacked: cv.vertical && cv.d.amPmText !== ""
             readonly property real fit: cv.vertical
                 ? Math.min(1, (cv.width - cv.padH) / Math.max(1, metrics.advanceWidth))
                 : 1
             TextMetrics {
                 id: metrics
-                text: cv.d.timeText + (cv.cfg.showSeconds ? ":" + cv.d.secondsText : "") + (cv.d.amPmText ? " " + cv.d.amPmText : "")
+                text: cv.d.timeText + (cv.cfg.showSeconds ? ":" + cv.d.secondsText : "")
+                      + (cv.d.amPmText && !clock.stacked ? " " + cv.d.amPmText : "")
                 font.pixelSize: Math.min(cv.u * 0.66, cv.u * 0.52 * cv.k)
                 font.weight: cv.weight
             }
-            Text {
-                id: hm
-                text: cv.d.timeText
-                color: cv.fg
-                opacity: cv.textOp
-                font.pixelSize: Math.min(cv.u * 0.66, cv.u * 0.52 * cv.k) * parent.fit
-                font.weight: cv.weight
-                font.features: { "tnum": 1 }
+            Row {
+                anchors.horizontalCenter: clock.stacked ? parent.horizontalCenter : undefined
+                Text {
+                    id: hm
+                    text: cv.d.timeText
+                    color: cv.fg
+                    opacity: cv.textOp
+                    font.pixelSize: Math.min(cv.u * 0.66, cv.u * 0.52 * cv.k) * clock.fit
+                    font.weight: cv.weight
+                    font.features: { "tnum": 1 }
+                }
+                Text {
+                    visible: cv.cfg.showSeconds
+                    anchors.baseline: hm.baseline
+                    text: ":" + cv.d.secondsText
+                    color: cv.fg
+                    opacity: cv.textOp * 0.55
+                    font.pixelSize: hm.font.pixelSize * 0.72
+                    font.weight: cv.weight
+                    font.features: { "tnum": 1 }
+                }
+                Text {
+                    visible: cv.d.amPmText !== "" && !clock.stacked
+                    anchors.baseline: hm.baseline
+                    text: " " + cv.d.amPmText
+                    color: cv.fg
+                    opacity: cv.textOp
+                    font.pixelSize: hm.font.pixelSize * 0.72
+                    font.weight: cv.weight
+                }
             }
             Text {
-                visible: cv.cfg.showSeconds
-                anchors.baseline: hm.baseline
-                text: ":" + cv.d.secondsText
-                color: cv.fg
-                opacity: cv.textOp * 0.55
-                font.pixelSize: hm.font.pixelSize * 0.72
-                font.weight: cv.weight
-                font.features: { "tnum": 1 }
-            }
-            Text {
-                visible: cv.d.amPmText !== ""
-                anchors.baseline: hm.baseline
-                text: " " + cv.d.amPmText
+                visible: clock.stacked
+                anchors.horizontalCenter: parent.horizontalCenter
+                text: cv.d.amPmText
                 color: cv.fg
                 opacity: cv.textOp
-                font.pixelSize: hm.font.pixelSize * 0.72
+                // Never larger than the time above it
+                font.pixelSize: Math.min(Math.min(cv.u * 0.66, cv.u * 0.52 * cv.k) * 0.72, hm.font.pixelSize)
                 font.weight: cv.weight
             }
         }
